@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vet House — Hospital veterinario</title>
+    <meta
+      name="description"
+      content="VetHouse es un hospital veterinario comprometido con el bienestar y la salud de tus mascotas. Atención integral, profesional y humana."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo-link" href="#inicio" aria-label="Vet House — inicio">
+          <img
+            class="logo-img"
+            src="images/logo-vethouse.png"
+            alt="Vet House: silueta de casa con mascotas y texto VETHOUSE"
+            width="120"
+            height="120"
+          />
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Abrir menú"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" aria-label="Principal">
+          <ul id="nav-menu" class="nav-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#mision">Nosotros</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#horarios">Horarios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#como-llegar">Cómo llegar</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <section id="inicio" class="hero" aria-labelledby="titulo-presentacion">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy reveal">
+            <p class="hero-eyebrow">Hospital veterinario</p>
+            <h1 id="titulo-presentacion">Vet House</h1>
+            <p class="hero-lead">
+              VetHouse es un hospital veterinario comprometido con el bienestar y la salud de tus
+              mascotas. Contamos con un equipo profesional y servicios integrales para brindar
+              atención médica de calidad, desde consultas preventivas hasta emergencias, siempre con
+              trato humano y especializado.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+50245428115">Llamar ahora</a>
+              <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section section--duo">
+        <div class="container duo-grid">
+          <section id="mision" class="card reveal" aria-labelledby="titulo-mision">
+            <h2 id="titulo-mision">Misión</h2>
+            <p>
+              Brindar atención veterinaria integral, confiable y de calidad, velando por la salud y
+              bienestar de las mascotas, con un servicio profesional y humano.
+            </p>
+          </section>
+          <section id="vision" class="card reveal" aria-labelledby="titulo-vision">
+            <h2 id="titulo-vision">Visión</h2>
+            <p>
+              Ser un hospital veterinario líder en la comunidad, reconocido por su excelencia
+              médica, innovación y amor por los animales.
+            </p>
+          </section>
+        </div>
+      </div>
+
+      <div class="section section--lists">
+        <div class="container lists-grid">
+          <section id="productos" class="card card--list reveal" aria-labelledby="titulo-productos">
+            <h2 id="titulo-productos"><span aria-hidden="true"></span> Productos</h2>
+            <ul class="check-list">
+              <li>Concentrado para perro y gato</li>
+              <li>Vitaminas</li>
+              <li>Medicamentos</li>
+              <li>Premios (snacks)</li>
+              <li>Comida húmeda</li>
+            </ul>
+          </section>
+          <section id="servicios" class="card card--list reveal" aria-labelledby="titulo-servicios">
+            <h2 id="titulo-servicios"><span aria-hidden="true"></span> Servicios</h2>
+            <ul class="check-list">
+              <li>Consultas veterinarias</li>
+              <li>Cirugías</li>
+              <li>Exámenes de laboratorio</li>
+              <li>Ultrasonido</li>
+              <li>Grooming (baño y estética)</li>
+              <li>Hospedaje para mascotas</li>
+              <li>Emergencias 24 horas</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <section id="galeria" class="section section--gallery reveal" aria-labelledby="titulo-galeria">
+        <div class="container">
+          <h2 id="titulo-galeria" class="section-title">Galería</h2>
+          <div
+            class="gallery-carousel"
+            data-gallery
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Galería de fotografías"
+          >
+            <button
+              type="button"
+              class="gallery-btn gallery-btn--prev"
+              aria-controls="gallery-track"
+              aria-label="Foto anterior"
+            >
+              <span class="gallery-btn-icon" aria-hidden="true"></span>
+            </button>
+            <div
+              class="gallery-viewport"
+              id="gallery-viewport"
+              tabindex="0"
+              aria-label="Vista de la galería. Usa flechas del teclado para cambiar de foto."
+            >
+              <div id="gallery-track" class="gallery-track">
+                <div class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 2">
+                  <img
+                    src="images/galeria/pancho.png"
+                    alt="Perro blanco con moño en mesa de estética en Vet House"
+                    loading="eager"
+                    width="1200"
+                    height="1600"
+                  />
+                </div>
+                <div class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 2">
+                  <img
+                    src="images/galeria/leike.png"
+                    alt="Perro dorado en consulta veterinaria en mesa de exploración"
+                    loading="lazy"
+                    width="1200"
+                    height="1600"
+                  />
+                </div>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="gallery-btn gallery-btn--next"
+              aria-controls="gallery-track"
+              aria-label="Foto siguiente"
+            >
+              <span class="gallery-btn-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+          <p class="gallery-counter" aria-live="polite">
+            <span class="gallery-current">1</span> / <span class="gallery-total">2</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="horarios" class="section section--horarios reveal" aria-labelledby="titulo-horarios">
+        <div class="container">
+          <h2 id="titulo-horarios" class="section-title">Horarios</h2>
+          <div class="horarios-panel">
+            <dl class="horarios-grid">
+              <div class="horario-row">
+                <dt>Clínica</dt>
+                <dd>Lunes a sábado, de 9:00 a. m. a 5:00 p. m.</dd>
+              </div>
+              <div class="horario-row">
+                <dt>Grooming (baño y estética)</dt>
+                <dd>Lunes a viernes, de 9:00 a. m. a 5:00 p. m.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section section--contact reveal" aria-labelledby="titulo-contacto">
+        <div class="container contact-inner">
+          <div class="contact-card">
+            <h2 id="titulo-contacto" class="section-title">Contacto</h2>
+            <address class="contact-address">
+              5ta Avenida, 0-63, zona 1, Barrio la Democracia<br />
+              Jalapa, Guatemala
+            </address>
+            <p class="contact-phone">
+              <span class="contact-label">Teléfono</span>
+              <a href="tel:+50245428115">4542 8115</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="como-llegar" class="section section--map reveal" aria-labelledby="titulo-como-llegar">
+        <div class="container">
+          <h2 id="titulo-como-llegar" class="section-title">Cómo llegar</h2>
+          <p class="map-link-wrap">
+            <a
+              class="btn btn-primary btn--external"
+              href="https://www.google.com/maps/search/?api=1&amp;query=J2M9%2BV88%2C%20Jalapa%2C%20Guatemala"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Abrir en Google Maps</a>
+          </p>
+          <div class="map-frame">
+            <iframe
+              title="Mapa: Vet House — J2M9+V88, Jalapa, Guatemala"
+              src="https://maps.google.com/maps?q=J2M9%2BV88%2C+Jalapa%2C+Guatemala&amp;hl=es&amp;z=17&amp;ie=UTF8&amp;output=embed"
+              width="600"
+              height="450"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Vet House — Hospital veterinario · Jalapa, Guatemala</p>
+        <a class="footer-top" href="#inicio" aria-label="Volver arriba">↑</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
